@@ -1,0 +1,249 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type84_delegatable_required_fields",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_lending_deps_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_mask_three_payment_flags",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_zero_loan_id_invalid_before_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_nonpositive_amount_bad_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_two_flags_invalid_flag",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_three_flags_invalid_flag",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_single_flag_each_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_no_flag_regular_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_universal_flag_ignored_in_popcount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fee_full_or_late_payment_normal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fee_missing_loan_normal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fee_remaining_at_increment_normal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fee_remaining_above_increment_estimate",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fee_expired_normal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fee_missing_broker_or_vault_normal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fee_asset_mismatch_normal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fee_overpayment_rounds_estimate_up",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fee_increments_minimum_one",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fee_increments_ceil_division",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_missing_loan_no_entry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_not_borrower_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_overpayment_not_allowed_invalid_flag",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_overpayment_allowed_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_paid_off_killed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_missing_broker_or_vault_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_wrong_asset",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_borrower_frozen_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_vault_deep_frozen_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_borrower_unauthorized_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_insufficient_funds_full_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_exact_balance_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_borrower_before_paid_off",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_objects_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_broker_fee_to_owner_cover_sufficient",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_broker_fee_to_pseudo_cover_short",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_broker_fee_to_pseudo_owner_frozen_or_unauth",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_both_broker_routes_deep_frozen_fail",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_unimpair_before_payment_failure_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_payment_type_selection",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_payment_parts_error_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_negative_parts_limit_exceeded",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_vault_broker_accounting",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_value_change_and_cover_credit",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_vault_rounding_down_and_internal_guard",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_auth_and_send_flow",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_broker_holding_recreate_duplicate_ignored",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_success_tes_success",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "5dfcf51d467e1c29e8ab9ae3d8462ed3627f8ef64a8ac4f5e1b73c51a03cedac",
+  "overall_pass": true,
+  "passed": 48,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 48
+}
